@@ -1,0 +1,6 @@
+*.xlsx
+*.xls
+RESULTADOS_FINAL/
+.Rhistory
+.RData
+.Rproj.user
